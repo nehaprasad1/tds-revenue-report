@@ -1,0 +1,14 @@
+Reproducible agent instructions (browser agent):
+
+1. Open the personal chart page for the question in a browser (link not published here).
+2. Read the Assignment ID shown under the "Daily revenue" heading.
+3. For each date button D01..D12:
+   a. Click the button (or press left/right arrows on the chart).
+   b. The status area under the buttons shows "Dxx · USD" followed by an image
+      that renders the exact whole-dollar value in pixel digits (not in DOM text).
+   c. Take a zoomed screenshot (2x) of the status area and read the digits.
+4. Cross-check each value against the plotted point height (axis 0k-100k).
+5. Write {"assignment": ID, "values": {"D01": n, ...}} to report.json as integers.
+
+Values read: D01 88983, D02 14708, D03 31022, D04 14729, D05 96121, D06 98304,
+D07 65593, D08 49652, D09 36568, D10 69431, D11 75024, D12 78027.
